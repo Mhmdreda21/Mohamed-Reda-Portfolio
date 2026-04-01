@@ -5,125 +5,203 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mohamed Reda – Data Analyst Portfolio</title>
     <style>
+        :root {
+            --primary: #1d4ed8;
+            --text: #1f2937;
+            --muted: #6b7280;
+            --bg: #f3f4f6;
+            --card: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial, sans-serif;
             line-height: 1.6;
             margin: 0;
             padding: 0;
-            background-color: #f4f4f4;
-            color: #333;
+            background-color: var(--bg);
+            color: var(--text);
         }
+
         header {
-            background: #007BFF;
+            background: linear-gradient(120deg, var(--primary), #2563eb);
             color: white;
-            padding: 1.5rem 0;
+            padding: 2rem 1rem;
             text-align: center;
         }
+
         header img {
-            width: 150px;
-            height: 150px;
+            width: 140px;
+            height: 140px;
             border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid rgba(255, 255, 255, 0.4);
             margin-bottom: 1rem;
         }
+
         main {
-            padding: 2rem;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 2rem 1rem 3rem;
         }
+
         section {
             margin-bottom: 2rem;
+            background: var(--card);
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
         }
+
         h1, h2 {
-            color: #007BFF;
+            margin-top: 0;
         }
-        ul {
-            margin: 0;
-            padding: 0 1.5rem;
+
+        h2 {
+            color: var(--primary);
         }
-        .project {
-            margin-bottom: 2rem;
+
+        .project-grid,
+        .repo-grid {
+            display: grid;
+            gap: 1rem;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
         }
+
+        .project,
+        .repo-card {
+            border: 1px solid #e5e7eb;
+            border-radius: 10px;
+            padding: 1rem;
+            background: #fff;
+        }
+
         .project img {
             width: 100%;
-            max-width: 600px;
-            margin: 1rem 0;
-            border-radius: 5px;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            margin: 0.8rem 0;
+        }
+
+        .repo-card h3 {
+            margin: 0 0 0.3rem;
+            font-size: 1.05rem;
+        }
+
+        .repo-meta {
+            color: var(--muted);
+            font-size: 0.9rem;
+            margin: 0.3rem 0;
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        #repo-status {
+            color: var(--muted);
+            margin-top: 0.6rem;
+            font-size: 0.95rem;
         }
     </style>
 </head>
 <body>
     <header>
-        <img src="https://via.placeholder.com/150" alt="Profile Picture">
+        <img src="m.jpg" alt="Mohamed Reda profile picture">
         <h1>Mohamed Reda – Data Analyst Portfolio</h1>
+        <p>Data storytelling, dashboards, and analytics projects.</p>
     </header>
+
     <main>
         <section>
             <h2>About Me</h2>
-            <p>Hello, I'm Mohamed Reda, a passionate Data Analyst with a strong foundation in computer science and artificial intelligence.
-                I graduated from the Faculty of Computer and Artificial Intelligence, where I cultivated a deep understanding of data analysis, programming, and problem-solving.</p>
-            <p>I have solid experience with programming languages like SQL, Python, and R, which I use to clean, analyze, and extract meaningful insights from complex datasets.
-                For data visualization and business intelligence, I specialize in tools like Power BI and Tableau, crafting interactive dashboards that help businesses make informed, data-driven decisions.</p>
-            <p>I’m committed to transforming raw data into actionable insights and creating impactful stories through visuals.
-                With a blend of technical expertise and a keen analytical mindset, I aim to help organizations unlock the true potential of their data.</p>
+            <p>
+                Hello, I'm Mohamed Reda, a passionate Data Analyst with a strong foundation in computer science and artificial intelligence.
+                I transform raw data into actionable insights using SQL, Python, Tableau, Power BI, and Excel.
+            </p>
         </section>
+
         <section>
-            <h2>Professional Experience</h2>
-            <p>Analyzed sales data to deliver comprehensive monthly, quarterly, and annual reports, identifying key trends and performance gaps.</p>
-            <p>Designed data-driven strategies to enhance sales performance and elevate customer satisfaction.</p>
-            <p>Explored sales data to uncover customer preferences, enabling tailored marketing and service initiatives that boosted sales outcomes.</p>
-        </section>
-        <section>
-            <h2>Highlighted Projects</h2>
-            <div class="project">
-                <h3>Supply Chain Analysis Project</h3>
-                <p><strong>Tools Used:</strong> Python, Tableau</p>
-                <img src="https://via.placeholder.com/600x300" alt="Supply Chain Dashboard Example">
-                <p>Conducted an in-depth supply chain analysis using Python for data preparation and Tableau for stakeholder-facing dashboards.</p>
-                <ul>
-                    <li>Utilized Python (Pandas, NumPy) for data cleaning and exploration.</li>
-                    <li>Created trend and anomaly visualizations using Matplotlib and Seaborn.</li>
-                    <li>Built interactive Tableau dashboards for better decision-making by stakeholders.</li>
-                </ul>
-            </div>
-            <div class="project">
-                <h3>Human Resources Dashboard</h3>
-                <p><strong>Tools Used:</strong> Tableau</p>
-                <img src="https://via.placeholder.com/600x300" alt="HR Dashboard Example">
-                <p>Built an HR dashboard to provide detailed insights into employee performance and HR metrics.</p>
-                <ul>
-                    <li>Imported and modeled data in Tableau.</li>
-                    <li>Created calculated fields and measures to drive insights.</li>
-                    <li>Designed a dynamic, interactive dashboard combining charts for an intuitive user experience.</li>
-                </ul>
-            </div>
-            <div class="project">
-                <h3>Northwind Traders Dashboard</h3>
-                <p><strong>Tools Used:</strong> SQL (SSMS), Power BI</p>
-                <img src="https://via.placeholder.com/600x300" alt="Northwind Dashboard Example">
-                <p>Developed a Power BI dashboard to analyze Northwind Traders' sales and operational data.</p>
-                <ul>
-                    <li>Cleaned and structured data using SQL queries (Joins, Unions).</li>
-                    <li>Built relational data models and defined calculated fields and measures.</li>
-                    <li>Designed and deployed Power BI dashboards for actionable insights.</li>
-                </ul>
-            </div>
-            <div class="project">
-                <h3>Superstore Analysis Project</h3>
-                <p><strong>Tools Used:</strong> Excel (Power Query, Power Pivot)</p>
-                <img src="https://via.placeholder.com/600x300" alt="Superstore Analysis Dashboard">
-                <p>Analyzed Superstore sales data to identify high-performing regions and opportunities for improvement.</p>
-                <ul>
-                    <li>Cleaned data using Power Query and modeled it with Power Pivot.</li>
-                    <li>Created insightful dashboards using Excel pivot tables and charts.</li>
-                </ul>
+            <h2>Portfolio Projects</h2>
+            <div class="project-grid">
+                <div class="project">
+                    <h3>HR Dashboard</h3>
+                    <img src="HRSummary.png" alt="HR Dashboard summary">
+                    <p>Tableau dashboard for workforce and HR metrics with interactive visual analysis.</p>
+                </div>
+                <div class="project">
+                    <h3>Northwind Dashboard</h3>
+                    <img src="Dashboard1.png" alt="Northwind dashboard">
+                    <p>Power BI project focused on sales and operations using SQL modeling and KPIs.</p>
+                </div>
+                <div class="project">
+                    <h3>Superstore Analysis</h3>
+                    <img src="Superstore.png" alt="Superstore dashboard">
+                    <p>Excel dashboard identifying top regions, profitability trends, and growth opportunities.</p>
+                </div>
             </div>
         </section>
+
         <section>
-            <h2>Skills and Expertise</h2>
-            <ul>
-                <li><strong>Technical Skills:</strong> Python (Pandas, NumPy, Matplotlib, Seaborn), Tableau, Power BI, SQL (SSMS), Excel (Power Query, Power Pivot)</li>
-                <li><strong>Core Competencies:</strong> Sales Data Analysis, Dashboard Creation, Data Cleaning, Customer Insights</li>
-            </ul>
+            <h2>GitHub Repositories</h2>
+            <p>
+                This section is loaded automatically from GitHub. Update
+                <code>GITHUB_USERNAME</code> in the script if needed.
+            </p>
+            <div id="repo-list" class="repo-grid"></div>
+            <p id="repo-status">Loading repositories...</p>
         </section>
     </main>
+
+    <script>
+        const GITHUB_USERNAME = "MohamedReda";
+        const MAX_REPOS = 6;
+
+        async function loadRepos() {
+            const repoList = document.getElementById("repo-list");
+            const repoStatus = document.getElementById("repo-status");
+
+            try {
+                const response = await fetch(`https://api.github.com/users/${GITHUB_USERNAME}/repos?sort=updated&per_page=${MAX_REPOS}`);
+
+                if (!response.ok) {
+                    throw new Error("Could not load repositories");
+                }
+
+                const repos = await response.json();
+
+                if (!repos.length) {
+                    repoStatus.textContent = "No public repositories found.";
+                    return;
+                }
+
+                repoStatus.textContent = `Showing ${repos.length} recent repositories from @${GITHUB_USERNAME}.`;
+
+                repos.forEach((repo) => {
+                    const card = document.createElement("article");
+                    card.className = "repo-card";
+                    card.innerHTML = `
+                        <h3><a href="${repo.html_url}" target="_blank" rel="noopener noreferrer">${repo.name}</a></h3>
+                        <p>${repo.description || "No description provided."}</p>
+                        <p class="repo-meta">⭐ ${repo.stargazers_count} • 🍴 ${repo.forks_count}</p>
+                        <p class="repo-meta">Updated: ${new Date(repo.updated_at).toLocaleDateString()}</p>
+                    `;
+                    repoList.appendChild(card);
+                });
+            } catch (error) {
+                repoStatus.textContent = "Unable to fetch repositories right now. Please try again later.";
+                console.error(error);
+            }
+        }
+
+        loadRepos();
+    </script>
 </body>
 </html>
